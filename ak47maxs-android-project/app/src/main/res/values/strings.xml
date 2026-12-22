@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AK47MAXS</string>
+    <string name="offline_title">ไม่มีการเชื่อมต่ออินเทอร์เน็ต</string>
+    <string name="offline_desc">กรุณาตรวจสอบสัญญาณ Wi-Fi หรืออินเทอร์เน็ตมือถือแล้วลองใหม่อีกครั้ง</string>
+    <string name="retry_button">ลองโหลดอีกครั้ง</string>
+</resources>
